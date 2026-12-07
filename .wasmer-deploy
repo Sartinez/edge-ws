@@ -1,0 +1,2 @@
+Trigger redeploy so the app picks up the corrected DOMAIN environment variable.
+
